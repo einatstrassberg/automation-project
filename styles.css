@@ -1,0 +1,22 @@
+
+body {
+    text-align: center;
+    background-color: #D4A5A5 ;
+}
+
+h1 {
+    color: blueviolet;
+}
+
+img{
+    height: 200px;
+    border: 2px solid red;
+}
+
+#topli {
+    color: red; background-color: blanchedalmond;
+}
+
+.mygreen {
+    color: green;
+}
